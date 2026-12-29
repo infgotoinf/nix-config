@@ -11,7 +11,6 @@
 
     home.packages = with pkgs; [
       # guitarix-vst
-      # surge
       surge-xt
       # bespokesynth-with-vst2
       # distrho-ports
@@ -20,14 +19,14 @@
       # helm
       # zynaddsubfx
       # synthv1
-      # ultrastable.lsp-plugins
       ladspaPlugins
       # calf
       # geonkick
       # carla
       cardinal # Crashes Kdenlive
       # vcv-rack
-      rubberband
+      # rubberband
+      lsp-plugins
       # airwindows
       # (airwindows.overrideAttrs {
       #   # Remove airwindows plugins you don't want

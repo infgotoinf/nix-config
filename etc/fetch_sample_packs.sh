@@ -130,7 +130,7 @@ drums=(
 
   'https://archive.org/compress/breakcore-is-not-a-good-way-to-get-laid-sample-pack/formats=FLAC&file=/breakcore-is-not-a-good-way-to-get-laid-sample-pack.zip'
 
-  'https://www.mediafire.com/?7y485sc5j4e30ve|0__PROD.+DESTROYED+drum+kit.zip'
+  # 'https://www.mediafire.com/?7y485sc5j4e30ve|0__PROD.+DESTROYED+drum+kit.zip'
   'https://www.mediafire.com/?08ymkkzkjx6drmd|deep_house_drum_samples.zip'
   'https://www.mediafire.com/?7q81baqf23ybz7x|dubstep_empire_drum_kit.zip'
   'https://archive.org/download/e0fafeb1f136717ef96884b8a4111417_nikutrax_resources_sample_pack1/nikutrax_resources_sample_pack1.zip'
