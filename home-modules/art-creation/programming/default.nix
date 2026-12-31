@@ -5,5 +5,6 @@
     ./helix.nix
     ./programing-languages.nix
     ./tools.nix
+    ./gamedev.nix
   ];
 }

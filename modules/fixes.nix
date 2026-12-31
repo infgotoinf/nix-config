@@ -17,14 +17,19 @@
     value = "524288";
   }];
 
-  # systemd.user.settings.Manager = {
-  #   DefaultTimeoutStopSec = 10;
-  # };
-  systemd.user.extraConfig = "DefaultTimeoutStartSec=10";
+  # systemd.user.extraConfig = "DefaultTimeoutStartSec=10";
+  systemd.user.settings.Manager = {
+    DefaultTimeoutStopSec = 10;
+  };
 
-  services.journald.extraConfig = ''
-    Storage=volotile
-    RateLimitInterval=30s
-    SystemMaxUse=16M
-  '';
+  # services.journald.extraConfig = ''
+  #   Storage=volotile
+  #   RateLimitInterval=30s
+  #   SystemMaxUse=16M
+  # '';
+  services.journald.settings.Journal = {
+    Storage = "volotile";
+    RateLimitInterval = "30s";
+    SystemMaxUse = "16M";
+  };
 }

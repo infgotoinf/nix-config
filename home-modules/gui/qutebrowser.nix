@@ -47,6 +47,9 @@
         content.javascript.clipboard = "access";
         colors.webpage.darkmode.enabled = false;
       };
+      "boosty.to" = {
+        colors.webpage.darkmode.enabled = false;
+      };
     };
 
     greasemonkey = [

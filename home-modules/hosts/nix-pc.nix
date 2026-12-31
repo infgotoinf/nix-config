@@ -11,8 +11,8 @@
   modeling.enable = true;
   video-editing.enable = true;
 
+  programs.discord.enable = true;
   # discord.enable = true;
-  # programs.discord.enable = true;
   # vesktop.enable = true;
 
   has_nvidia_gpu = true;

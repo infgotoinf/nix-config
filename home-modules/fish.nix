@@ -28,8 +28,8 @@
       build-package-path = ''nix-build -E "with import <nixpkgs> {}; callPackage $argv[1] {}"'';
     };
     shellAbbrs = {
-      # hs = "NIXPKGS_ALLOW_UNFREE=1 nh home switch --impure --show-activation-logs";
-      hs = "nh home switch --impure --show-activation-logs -c ${hostname}";
+      # hs = "NIXPKGS_ALLOW_UNFREE=1 nh home switch --impure";
+      hs = "nh home switch --impure -c ${hostname}";
       ns = "nix-shell --run fish";
       oss = "sudo nh os switch --impure -RH ${hostname}";
       ost = "sudo nh os test --impure -RH ${hostname}";

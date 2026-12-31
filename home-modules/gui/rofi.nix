@@ -2,14 +2,26 @@
 {
   programs.rofi = {
     enable = true;
-    terminal = "${pkgs.wezterm}/bin/wezterm";
-    extraConfig = {
+    settings = {
+      terminal = "${pkgs.wezterm}/bin/wezterm";
       max-history = 99;
       "kb-accept-entry" = "Return,KP_Enter";
       "kb-remove-to-eol" = "";
       "kb-row-up" = "Control+k,Up";
       "kb-row-down" = "Control+j,Down";
+
+      modes = [
+        "drun"
+        "emoji"
+        # "nerdy"
+        # "top"
+      ];
     };
+    plugins = with pkgs; [
+      rofi-emoji
+      # rofi-nerdy
+      # rofi-top
+    ];
     theme =
     let
       # Use `mkLiteral` for string-like values that should show without
@@ -110,17 +122,5 @@
         ];
       };
     };
-
-    modes = [
-      "drun"
-      "emoji"
-      # "nerdy"
-      # "top"
-    ];
-    plugins = with pkgs; [
-      rofi-emoji
-      # rofi-nerdy
-      # rofi-top
-    ];
   };
 }
