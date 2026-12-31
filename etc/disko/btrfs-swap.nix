@@ -18,7 +18,8 @@
             # EFI
             ESP = {
               priority = 2;
-              # Since NixOS stores all installed kernels' versions in boot, I don't recommend going below 0.5GiB
+              # Since NixOS stores all installed kernels' versions in boot, I don't recommend going below 1G
+              # (I personaly had annoying problems with 0.5G boot)
               # https://discourse.nixos.org/t/boot-partition-is-too-small-and-becoming-full/32194
               size = "1G";
               type = "EF00";
@@ -31,7 +32,11 @@
             };
 
             swap = {
-              size = "RAM-SIZE"; # For example "8G" or "16G"
+              size = "YOUR-RAM-SIZE"; # For example "8G" or "16G"
+              # size = "8G";
+              # size = "12G";
+              # size = "16G";
+              # size = "32G";
               content = {
                 type = "swap";
                 resumeDevice = true;
