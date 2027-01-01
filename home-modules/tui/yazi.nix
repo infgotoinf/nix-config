@@ -123,7 +123,7 @@
         {
           # https://github.com/sxyazi/yazi/discussions/327
           on = [ "<C-n>" ];
-          run = ''shell -- ${pkgs.dragon-drop}/bin/dragon-drop -x -i -T "$@" -a -s 100'';
+          run = ''shell -- ${pkgs.dragon-drop}/bin/dragon-drop -x -i -T %s -a -s 100'';
         }
         {
           on   = "<C-g>";

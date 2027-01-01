@@ -127,7 +127,7 @@
 
       content.webrtc_ip_handling_policy = "default-public-and-private-interfaces";
       qt.args = [
-        "--enable-gpu-rasterization"
+        "enable-gpu-rasterization"
       ];
       auto_save.session = true;
 
